@@ -1,0 +1,254 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  color: #000;
+  border: 15px solid #1e90ff;
+  font-size: 13px;
+}
+
+.site-header {
+  text-align: center;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.banner {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #000;
+}
+
+.content {
+  max-width: 800px;
+  margin: auto;
+  padding: 12px;
+}
+
+.hotline-row {
+  display: flex;
+  flex-wrap: nowrap;       /* force one row */
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.hotline-card,
+.barangay-report-card {
+  flex: 1 1 0;             /* equal width for all five */
+  min-width: 160px;
+  border-radius: 6px;
+  padding: 8px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.hotline-card.red,
+.barangay-report-card {
+  background: #1e90ff;
+  color: #fff;
+}
+
+.hotline-card h2,
+.barangay-report-card h2 {
+  margin: 4px 0;
+  font-size: 1em;
+}
+
+.hotline-card p {
+  font-size: 0.9em;
+}
+
+.hotline-icon {
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: 0 auto 8px auto;
+}
+
+.hotline-card.shadow,
+.barangay-report-card {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+  transition: box-shadow 0.3s ease;
+}
+
+.hotline-card.shadow:hover,
+.barangay-report-card:hover {
+  box-shadow: 0 10px 18px rgba(0,0,0,0.5);
+}
+
+.barangay-report-card button {
+  background: #fff;
+  color: #1e90ff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.barangay-report-card button:hover {
+  background: #0056b3;
+  color: #fff;
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+@media (min-width: 992px) {
+  .bottom-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  background: #f9f9f9;
+  border-radius: 6px;
+  padding: 10px;
+  border: 2px solid #555;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #000;
+  font-size: 1em;
+}
+
+.evacuation-item {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+  font-size: 0.9em;
+}
+
+.evacuation-item img {
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+}
+
+.contacts-card {
+  background: #fff;
+  border: 2px solid #555;
+}
+
+.contact-card.white {
+  background: #fff;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 4px;
+  text-align: center;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.contact-card.white a {
+  color: #000;
+  text-decoration: none;
+  font-size: 0.95em;
+}
+
+.contact-card.white a:hover {
+  text-decoration: underline;
+}
+
+form input, form textarea, form button {
+  display: block;
+  width: 95%;
+  margin: 5px auto;
+  padding: 7px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 0.9em;
+}
+
+form button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.map-placeholder {
+  background: #ddd;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  margin-top: 15px;
+  font-size: 0.85em;
+}
+
+.site-footer nav {
+  margin-bottom: 6px;
+}
+
+.site-footer a {
+  margin: 0 6px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+@media (max-width: 768px) {
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+  .hotline-row {
+    flex-direction: column; /* stack on mobile */
+  }
+  
+  .map-container {
+    width: 100%;
+    height: 300px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  }
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  width: 300px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.modal-content h2 {
+  margin-top: 0;
+}
+
+.contact-box {
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.close {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
